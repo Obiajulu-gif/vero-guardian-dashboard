@@ -21,26 +21,26 @@ export function isSupportedLanguage(language: string): language is SupportedLang
 export const resources = {
   en: {
     translation: {
+      language: { label: 'Language', ariaLabel: 'Select language' },
+      app: {
+        networkName: 'Decentralized Validation Network',
+        subtitle: 'Decentralized Validation Network',
+        footerCopyright: '© 2026 Vero Guardian. All rights reserved.',
+        footer: '© 2026 Vero Guardian. All rights reserved.',
+        footerNavigation: 'Footer Navigation',
+        footerNav: 'Footer Navigation',
+      },
       common: {
-        active: 'Active',
         admin: 'Admin',
+        guardian: 'Guardian',
+        unauthorized: 'Unauthorized',
+        yes: 'Yes',
+        no: 'No',
+        active: 'Active',
+        status: 'Status',
         documentation: 'Documentation',
         discord: 'Discord',
         github: 'GitHub',
-        guardian: 'Guardian',
-        no: 'No',
-        status: 'Status',
-        unauthorized: 'Unauthorized',
-        yes: 'Yes',
-      },
-      app: {
-        networkName: 'Decentralized Validation Network',
-        footerCopyright: '© 2026 Vero Guardian. All rights reserved.',
-        footerNavigation: 'Footer Navigation',
-      },
-      language: {
-        ariaLabel: 'Select language',
-        label: 'Language',
       },
       wallet: {
         connect: 'Connect Wallet',
@@ -48,9 +48,6 @@ export const resources = {
         connecting: 'Connecting wallet...',
         disconnect: 'Disconnect wallet',
         loading: 'Loading...',
-      },
-      theme: {
-        ariaLabel: 'Current theme is {{theme}}. Click to change theme.',
       },
       role: {
         checking: 'Checking...',
@@ -67,14 +64,8 @@ export const resources = {
         guardianDescription: 'Review and validate pull requests to maintain network security and earn rewards.',
         guestDescription: 'Connect an authorized wallet to review and validate pull requests.',
       },
-      stats: {
-        reputation: 'Reputation',
-        role: 'Role',
-        validations: 'Validations',
-      },
-      admin: {
-        management: 'Admin Management',
-      },
+      stats: { reputation: 'Reputation', validations: 'Validations', role: 'Role' },
+      admin: { management: 'Admin Management' },
       actions: {
         heading: 'Quick Actions',
         networkStatus: 'View Network Status',
@@ -87,9 +78,9 @@ export const resources = {
         count_one: '{{count}} PR',
         count_other: '{{count}} PRs',
         summary: 'PR #{{id}} - {{author}}',
-        ariaLabel: 'PR number {{id}}: {{title}}',
         votes_one: '{{count}} vote',
         votes_other: '{{count}} votes',
+        ariaLabel: 'PR number {{id}}: {{title}}',
         titleMultiSig: 'Add multi-signature support for transactions',
         titleGas: 'Optimize smart contract gas fees',
         titleRateLimit: 'Implement rate limiting for API endpoints',
@@ -99,16 +90,8 @@ export const resources = {
         verifyMultiSig: 'Verify multi-sig transaction security',
         auditGas: 'Audit gas optimization changes',
         validateRateLimit: 'Validate rate limiting implementation',
-        priority: {
-          high: 'HIGH',
-          medium: 'MEDIUM',
-          low: 'LOW',
-        },
-        status: {
-          completed: 'completed',
-          pending: 'pending',
-          inProgress: 'in progress',
-        },
+        priority: { high: 'HIGH', medium: 'MEDIUM', low: 'LOW' },
+        status: { completed: 'completed', pending: 'pending', inProgress: 'in progress' },
       },
       vote: {
         voted: 'Voted',
@@ -116,21 +99,23 @@ export const resources = {
         checking: 'Checking...',
         unauthorized: 'Unauthorized',
         vote: 'Vote',
-        aria: {
-          voted: 'Voted for PR #{{prId}}',
-          signing: 'Casting vote for PR #{{prId}}',
-          checkingAccess: 'Checking vote access for PR #{{prId}}',
-          missingWallet: 'Connect wallet to vote for PR #{{prId}}',
-          unauthorized: 'Not authorized to vote for PR #{{prId}}',
-          ready: 'Vote for PR #{{prId}}',
-        },
         toast: {
           connectWallet: 'Connect your wallet first',
           notGuardian: 'Not an authorized Guardian',
           recorded: 'Vote recorded',
           failed: 'Vote failed',
         },
+        aria: {
+          voted: 'Voted for PR #{{prId}}',
+          signing: 'Casting vote for PR #{{prId}}',
+          checking: 'Checking vote access for PR #{{prId}}',
+          checkingAccess: 'Checking vote access for PR #{{prId}}',
+          missingWallet: 'Connect wallet to vote for PR #{{prId}}',
+          unauthorized: 'Not authorized to vote for PR #{{prId}}',
+          ready: 'Vote for PR #{{prId}}',
+        },
       },
+      theme: { ariaLabel: 'Current theme is {{theme}}. Click to change theme.' },
       network: {
         ariaLabel: 'Stellar RPC network status',
         heading: 'Stellar RPC status',
@@ -148,16 +133,13 @@ export const resources = {
         unavailable: 'RPC health status unavailable. Switch RPC endpoints if this continues.',
         slow: 'RPC responded slowly. Network requests may take longer than expected.',
         normal: 'RPC getHealth is responding normally',
-        returnedError: 'RPC getHealth returned an error',
       },
       errorBoundary: {
         title: 'Something went wrong',
         description: 'The dashboard encountered an unexpected error.',
         retry: 'Try again',
       },
-      toast: {
-        closeNotification: 'Close notification',
-      },
+      toast: { closeNotification: 'Close notification' },
       audit: {
         loading: 'Loading PR information...',
         error: 'Error: {{message}}',
@@ -179,26 +161,26 @@ export const resources = {
   },
   es: {
     translation: {
+      language: { label: 'Idioma', ariaLabel: 'Seleccionar idioma' },
+      app: {
+        networkName: 'Red de validacion descentralizada',
+        subtitle: 'Red de validacion descentralizada',
+        footerCopyright: '© 2026 Vero Guardian. Todos los derechos reservados.',
+        footer: '© 2026 Vero Guardian. Todos los derechos reservados.',
+        footerNavigation: 'Navegacion del pie de pagina',
+        footerNav: 'Navegacion del pie de pagina',
+      },
       common: {
-        active: 'Activo',
         admin: 'Admin',
+        guardian: 'Guardian',
+        unauthorized: 'No autorizado',
+        yes: 'Si',
+        no: 'No',
+        active: 'Activo',
+        status: 'Estado',
         documentation: 'Documentacion',
         discord: 'Discord',
         github: 'GitHub',
-        guardian: 'Guardian',
-        no: 'No',
-        status: 'Estado',
-        unauthorized: 'No autorizado',
-        yes: 'Si',
-      },
-      app: {
-        networkName: 'Red de validacion descentralizada',
-        footerCopyright: '© 2026 Vero Guardian. Todos los derechos reservados.',
-        footerNavigation: 'Navegacion del pie de pagina',
-      },
-      language: {
-        ariaLabel: 'Seleccionar idioma',
-        label: 'Idioma',
       },
       wallet: {
         connect: 'Conectar billetera',
@@ -206,9 +188,6 @@ export const resources = {
         connecting: 'Conectando billetera...',
         disconnect: 'Desconectar billetera',
         loading: 'Cargando...',
-      },
-      theme: {
-        ariaLabel: 'El tema actual es {{theme}}. Haz clic para cambiar el tema.',
       },
       role: {
         checking: 'Verificando...',
@@ -225,14 +204,8 @@ export const resources = {
         guardianDescription: 'Revisa y valida pull requests para mantener la seguridad de la red y ganar recompensas.',
         guestDescription: 'Conecta una billetera autorizada para revisar y validar pull requests.',
       },
-      stats: {
-        reputation: 'Reputacion',
-        role: 'Rol',
-        validations: 'Validaciones',
-      },
-      admin: {
-        management: 'Gestion de administracion',
-      },
+      stats: { reputation: 'Reputacion', validations: 'Validaciones', role: 'Rol' },
+      admin: { management: 'Gestion de administracion' },
       actions: {
         heading: 'Acciones rapidas',
         networkStatus: 'Ver estado de la red',
@@ -245,9 +218,9 @@ export const resources = {
         count_one: '{{count}} PR',
         count_other: '{{count}} PRs',
         summary: 'PR #{{id}} - {{author}}',
-        ariaLabel: 'PR numero {{id}}: {{title}}',
         votes_one: '{{count}} voto',
         votes_other: '{{count}} votos',
+        ariaLabel: 'PR numero {{id}}: {{title}}',
         titleMultiSig: 'Agregar soporte multifirma para transacciones',
         titleGas: 'Optimizar tarifas de gas del contrato inteligente',
         titleRateLimit: 'Implementar limites de tasa para endpoints API',
@@ -257,16 +230,8 @@ export const resources = {
         verifyMultiSig: 'Verificar seguridad de transacciones multifirma',
         auditGas: 'Auditar cambios de optimizacion de gas',
         validateRateLimit: 'Validar implementacion de limites de tasa',
-        priority: {
-          high: 'ALTA',
-          medium: 'MEDIA',
-          low: 'BAJA',
-        },
-        status: {
-          completed: 'completado',
-          pending: 'pendiente',
-          inProgress: 'en progreso',
-        },
+        priority: { high: 'ALTA', medium: 'MEDIA', low: 'BAJA' },
+        status: { completed: 'completado', pending: 'pendiente', inProgress: 'en progreso' },
       },
       vote: {
         voted: 'Votado',
@@ -274,21 +239,23 @@ export const resources = {
         checking: 'Verificando...',
         unauthorized: 'No autorizado',
         vote: 'Votar',
-        aria: {
-          voted: 'Votado por PR #{{prId}}',
-          signing: 'Emitiendo voto para PR #{{prId}}',
-          checkingAccess: 'Verificando acceso de voto para PR #{{prId}}',
-          missingWallet: 'Conecta la billetera para votar por PR #{{prId}}',
-          unauthorized: 'Sin autorizacion para votar por PR #{{prId}}',
-          ready: 'Votar por PR #{{prId}}',
-        },
         toast: {
           connectWallet: 'Conecta tu billetera primero',
           notGuardian: 'No eres un Guardian autorizado',
           recorded: 'Voto registrado',
           failed: 'El voto fallo',
         },
+        aria: {
+          voted: 'Votado por PR #{{prId}}',
+          signing: 'Emitiendo voto para PR #{{prId}}',
+          checking: 'Verificando acceso de voto para PR #{{prId}}',
+          checkingAccess: 'Verificando acceso de voto para PR #{{prId}}',
+          missingWallet: 'Conecta la billetera para votar por PR #{{prId}}',
+          unauthorized: 'Sin autorizacion para votar por PR #{{prId}}',
+          ready: 'Votar por PR #{{prId}}',
+        },
       },
+      theme: { ariaLabel: 'El tema actual es {{theme}}. Haz clic para cambiar el tema.' },
       network: {
         ariaLabel: 'Estado de red Stellar RPC',
         heading: 'Estado de Stellar RPC',
@@ -306,16 +273,13 @@ export const resources = {
         unavailable: 'Estado de salud RPC no disponible. Cambia de endpoint RPC si continua.',
         slow: 'RPC respondio lentamente. Las solicitudes de red pueden tardar mas de lo esperado.',
         normal: 'RPC getHealth responde normalmente',
-        returnedError: 'RPC getHealth devolvio un error',
       },
       errorBoundary: {
         title: 'Algo salio mal',
         description: 'El panel encontro un error inesperado.',
         retry: 'Intentar de nuevo',
       },
-      toast: {
-        closeNotification: 'Cerrar notificacion',
-      },
+      toast: { closeNotification: 'Cerrar notificacion' },
       audit: {
         loading: 'Cargando informacion del PR...',
         error: 'Error: {{message}}',
@@ -337,26 +301,26 @@ export const resources = {
   },
   fr: {
     translation: {
+      language: { label: 'Langue', ariaLabel: 'Selectionner la langue' },
+      app: {
+        networkName: 'Reseau de validation decentralise',
+        subtitle: 'Reseau de validation decentralise',
+        footerCopyright: '© 2026 Vero Guardian. Tous droits reserves.',
+        footer: '© 2026 Vero Guardian. Tous droits reserves.',
+        footerNavigation: 'Navigation du pied de page',
+        footerNav: 'Navigation du pied de page',
+      },
       common: {
-        active: 'Actif',
         admin: 'Admin',
+        guardian: 'Gardien',
+        unauthorized: 'Non autorise',
+        yes: 'Oui',
+        no: 'Non',
+        active: 'Actif',
+        status: 'Statut',
         documentation: 'Documentation',
         discord: 'Discord',
         github: 'GitHub',
-        guardian: 'Gardien',
-        no: 'Non',
-        status: 'Statut',
-        unauthorized: 'Non autorise',
-        yes: 'Oui',
-      },
-      app: {
-        networkName: 'Reseau de validation decentralise',
-        footerCopyright: '© 2026 Vero Guardian. Tous droits reserves.',
-        footerNavigation: 'Navigation du pied de page',
-      },
-      language: {
-        ariaLabel: 'Selectionner la langue',
-        label: 'Langue',
       },
       wallet: {
         connect: 'Connecter le portefeuille',
@@ -364,9 +328,6 @@ export const resources = {
         connecting: 'Connexion du portefeuille...',
         disconnect: 'Deconnecter le portefeuille',
         loading: 'Chargement...',
-      },
-      theme: {
-        ariaLabel: 'Le theme actuel est {{theme}}. Cliquez pour changer de theme.',
       },
       role: {
         checking: 'Verification...',
@@ -383,14 +344,8 @@ export const resources = {
         guardianDescription: 'Examinez et validez les pull requests pour maintenir la securite du reseau et gagner des recompenses.',
         guestDescription: 'Connectez un portefeuille autorise pour examiner et valider les pull requests.',
       },
-      stats: {
-        reputation: 'Reputation',
-        role: 'Role',
-        validations: 'Validations',
-      },
-      admin: {
-        management: 'Gestion admin',
-      },
+      stats: { reputation: 'Reputation', validations: 'Validations', role: 'Role' },
+      admin: { management: 'Gestion admin' },
       actions: {
         heading: 'Actions rapides',
         networkStatus: 'Voir le statut du reseau',
@@ -403,9 +358,9 @@ export const resources = {
         count_one: '{{count}} PR',
         count_other: '{{count}} PRs',
         summary: 'PR #{{id}} - {{author}}',
-        ariaLabel: 'PR numero {{id}}: {{title}}',
         votes_one: '{{count}} vote',
         votes_other: '{{count}} votes',
+        ariaLabel: 'PR numero {{id}}: {{title}}',
         titleMultiSig: 'Ajouter le support multi-signature pour les transactions',
         titleGas: 'Optimiser les frais de gas du contrat intelligent',
         titleRateLimit: 'Implementer la limitation de debit pour les endpoints API',
@@ -415,16 +370,8 @@ export const resources = {
         verifyMultiSig: 'Verifier la securite des transactions multi-sig',
         auditGas: 'Auditer les changements d optimisation de gas',
         validateRateLimit: 'Valider l implementation de la limitation de debit',
-        priority: {
-          high: 'HAUTE',
-          medium: 'MOYENNE',
-          low: 'BASSE',
-        },
-        status: {
-          completed: 'termine',
-          pending: 'en attente',
-          inProgress: 'en cours',
-        },
+        priority: { high: 'HAUTE', medium: 'MOYENNE', low: 'BASSE' },
+        status: { completed: 'termine', pending: 'en attente', inProgress: 'en cours' },
       },
       vote: {
         voted: 'Vote',
@@ -432,21 +379,23 @@ export const resources = {
         checking: 'Verification...',
         unauthorized: 'Non autorise',
         vote: 'Voter',
-        aria: {
-          voted: 'Vote pour la PR #{{prId}}',
-          signing: 'Vote en cours pour la PR #{{prId}}',
-          checkingAccess: 'Verification de l acces au vote pour la PR #{{prId}}',
-          missingWallet: 'Connectez le portefeuille pour voter pour la PR #{{prId}}',
-          unauthorized: 'Non autorise a voter pour la PR #{{prId}}',
-          ready: 'Voter pour la PR #{{prId}}',
-        },
         toast: {
           connectWallet: 'Connectez d abord votre portefeuille',
           notGuardian: 'Gardien non autorise',
           recorded: 'Vote enregistre',
           failed: 'Echec du vote',
         },
+        aria: {
+          voted: 'Vote pour la PR #{{prId}}',
+          signing: 'Vote en cours pour la PR #{{prId}}',
+          checking: 'Verification de l acces au vote pour la PR #{{prId}}',
+          checkingAccess: 'Verification de l acces au vote pour la PR #{{prId}}',
+          missingWallet: 'Connectez le portefeuille pour voter pour la PR #{{prId}}',
+          unauthorized: 'Non autorise a voter pour la PR #{{prId}}',
+          ready: 'Voter pour la PR #{{prId}}',
+        },
       },
+      theme: { ariaLabel: 'Le theme actuel est {{theme}}. Cliquez pour changer de theme.' },
       network: {
         ariaLabel: 'Statut du reseau Stellar RPC',
         heading: 'Statut Stellar RPC',
@@ -464,16 +413,13 @@ export const resources = {
         unavailable: 'Statut de sante RPC indisponible. Changez d endpoint RPC si cela continue.',
         slow: 'RPC a repondu lentement. Les requetes reseau peuvent prendre plus de temps que prevu.',
         normal: 'RPC getHealth repond normalement',
-        returnedError: 'RPC getHealth a retourne une erreur',
       },
       errorBoundary: {
         title: 'Une erreur est survenue',
         description: 'Le tableau de bord a rencontre une erreur inattendue.',
         retry: 'Reessayer',
       },
-      toast: {
-        closeNotification: 'Fermer la notification',
-      },
+      toast: { closeNotification: 'Fermer la notification' },
       audit: {
         loading: 'Chargement des informations de PR...',
         error: 'Erreur: {{message}}',
@@ -500,12 +446,8 @@ if (!i18n.isInitialized) {
     resources,
     lng: defaultLanguage,
     fallbackLng: defaultLanguage,
-    interpolation: {
-      escapeValue: false,
-    },
-    react: {
-      useSuspense: false,
-    },
+    interpolation: { escapeValue: false },
+    react: { useSuspense: false },
   });
 }
 

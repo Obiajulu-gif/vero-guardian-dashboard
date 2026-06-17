@@ -7,13 +7,12 @@ import i18n, { defaultLanguage, isSupportedLanguage, languageStorageKey } from '
 export function I18nProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const storedLanguage = window.localStorage.getItem(languageStorageKey);
-    if (storedLanguage && isSupportedLanguage(storedLanguage)) {
-      void i18n.changeLanguage(storedLanguage);
-      document.documentElement.lang = storedLanguage;
-      return;
-    }
+    const nextLanguage = storedLanguage && isSupportedLanguage(storedLanguage)
+      ? storedLanguage
+      : defaultLanguage;
 
-    document.documentElement.lang = defaultLanguage;
+    void i18n.changeLanguage(nextLanguage);
+    document.documentElement.lang = nextLanguage;
   }, []);
 
   return <I18nextProvider i18n={i18n}>{children}</I18nextProvider>;
